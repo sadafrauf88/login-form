@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>Signup Form</h2>
+        
+        <div class="toggle-btns">
+            <button class="toggle-btn" id="bu"><a href="index.html">login</a></button>
+            <button class="toggle-btn" id="">Signup</button>
+        </div>
+
+        <form>
+            <input type="email" placeholder="Email Address" id="email" >
+            <input type="password" placeholder="Password" id="password">
+            <input type="password" placeholder="Confirm password" id="confirmPassword">
+            
+            <button type="submit" class="signup-submit"  onclick="submitForm()">Signup</button>
+        </form>
+    </div>
+
+       
+        <div id="displayArea" style=" margin-top:20px; text-align:left;">
+            <h3>Email:</h3>
+            <p id="showEmail"></p>
+             <h3>Password :</h3>
+            <p id="showPass"></p> 
+        </div>
+    
+
+    <script src="script .js"></script>
+</body>
+</html> 
+
